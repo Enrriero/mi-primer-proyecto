@@ -1,6 +1,6 @@
-﻿# Mi Primer Proyecto
+# Mi Primer Proyecto
 
-Proyecto de practica con Python y Claude.
+Proyecto de práctica con Python y Claude.
 
 ## Requisitos
 
@@ -8,10 +8,10 @@ Proyecto de practica con Python y Claude.
 
 ## Uso
 
-`ash
+```bash
 python main.py
-`
+```
 
 ## Funciones
 
-- saludar(nombre): Retorna un saludo personalizado.
+- `saludar(nombre)`: Retorna un saludo personalizado.
